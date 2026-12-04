@@ -11,14 +11,16 @@ one image": it draws a newspaper front page — **The World Today** — summing
 up Friday 4 December 2026 and writes it to `/output/entry.png`.
 
 The front page leads with India passing the delimitation and women's
-reservation bills (a third of seats reserved for women), then Kyiv hit for a
-third straight day, the UN warning of the strongest El Nino on record,
-Nvidia chief Jensen Huang grilled at the US Senate, a magnitude 5.5 quake in
-Turkey, and Gukesh drawing Game 7 of the World Chess Championship — plus an
-"Also today" band covering the UAE quitting the Sudan Quad, the UN's $2.8bn
-Horn of Africa appeal, Gaza camps flooded, Kim ending his China visit, the
-Nepal flood toll, Norway axing its Nobel Peace Prize chief, and Haaland's
-milestone.
+reservation Bills (a third of seats reserved for women, and the Lok Sabha
+set to grow from 550 to 850 members), then a Russian missile hitting a Kyiv
+shopping centre on the third straight day of strikes, Nvidia chief Jensen
+Huang grilled by a US Senate committee over chips smuggled to China, the UN
+weather agency calling this the strongest El Nino on record, a magnitude
+5.5 quake in Turkey, and Gukesh drawing Game 8 of the World Chess
+Championship — plus an "Also today" band covering the UAE quitting the
+Sudan Quad, the UN's $2.8bn Horn of Africa appeal, Gaza camps flooded,
+Norway axing its Nobel Peace Prize chief, Haaland's scoring milestone, and
+the Senate sending the Epstein files bill to Trump.
 
 Everything is drawn from code with the Python standard library only — a
 hand-built 5x7 bitmap font, rectangles, circles and lines painted onto a
